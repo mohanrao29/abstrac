@@ -7,6 +7,9 @@ abstract class Animal {
         println("This animal eats food.")
     }
 }
+fun test(){
+
+}
 
 // Subclass 1
 class Dog : Animal() {
@@ -32,3 +35,4 @@ fun main() {
     cat.makeSound()  // Output: Cat says: Meow Meow
     cat.eat()        // Output: This animal eats food.
 }
+
